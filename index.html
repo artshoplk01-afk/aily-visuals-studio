@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuraArt Scheduler</title>
+  <style>
+    :root {
+      --bg: #0f1221;
+      --card: #181c33;
+      --text: #f4f5fb;
+      --muted: #b7bdd6;
+      --accent: #ff6b4a;
+      --border: #2a3052;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px 72px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 107, 74, 0.14);
+      color: #ff9c85;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 2.2rem;
+      letter-spacing: -0.02em;
+    }
+    p.lead {
+      margin: 0 0 32px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    li { margin-bottom: 8px; }
+    a { color: #ff8e72; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.92rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">Personal Creative Publishing Tool</span>
+    <h1>AuraArt Scheduler</h1>
+    <p class="lead">
+      AuraArt Scheduler is an internal content-publishing utility built to organize, schedule,
+      and publish original AI-generated visual artwork to its owner's Pinterest Business boards
+      through the official Pinterest API (v5).
+    </p>
+
+    <section class="card">
+      <h2>What AuraArt Scheduler Does</h2>
+      <ul>
+        <li>Prepares original daily visual artwork along with structured titles, descriptions, and accessibility alt text.</li>
+        <li>Connects securely to the owner's Pinterest Business account using OAuth 2.0.</li>
+        <li>Publishes scheduled Pins to designated curated boards via the official Pinterest API v5.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Scope &amp; Privacy</h2>
+      <ul>
+        <li>Operated solely by its owner for internal creative publishing—not open to public or third-party user sign-ups.</li>
+        <li>Does not collect, sell, or share personal data from third-party users.</li>
+        <li>Read the full <a href="privacy.html">Privacy Policy</a> for details on OAuth token handling and revocation.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>Contact: <a href="mailto:artshoplk01@gmail.com">artshoplk01@gmail.com</a></span>
+      <span><a href="privacy.html">Privacy Policy</a></span>
+    </footer>
+  </main>
+</body>
+</html>
